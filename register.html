@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Customer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>🍱 APPNA SWAAD</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="customers.html">Customers</a>
+    <a href="search.html">Search</a>
+    <a href="cancel.html">Cancel Tiffin</a>
+    <a href="sunday.html">Sunday Special</a>
+    <a href="bill.html">Monthly Bill</a>
+</nav>
+
+<div class="panel">
+    <h2>👤 Customer Registration</h2>
+
+    <form id="registerForm">
+
+        <div class="field">
+            <label>Customer Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+      <div class="field">
+    <label for="mobile">Mobile Number</label>
+    <input type="tel"
+           id="mobile"
+           inputmode="numeric"
+           placeholder="Enter 10 digit mobile number"
+           pattern="[0-9]{10}"
+           title="Mobile number must be exactly 10 digits"
+           required>
+</div>
+        <div class="field">
+            <label>Address</label>
+            <textarea id="address" required></textarea>
+        </div>
+
+        <div class="field">
+            <label>Number of Members</label>
+            <input type="number" id="members" min="1" required>
+        </div>
+
+        <div class="field">
+            <label>Tiffin Preference</label>
+            <select id="choice">
+                <option value="1">Lunch Only</option>
+                <option value="2">Dinner Only</option>
+                <option value="3">Both Lunch and Dinner</option>
+            </select>
+        </div>
+
+        <button type="submit">Register Customer</button>
+
+    </form>
+
+    <div id="formMsg" class="message"></div>
+</div>
+
+</body>
+</html>

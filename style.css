@@ -1,0 +1,229 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f4e9;
+    color: #26352b;
+}
+
+header {
+    background: #174b35;
+    color: white;
+    padding: 22px 7%;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header span {
+    color: #f3c65e;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+nav {
+    background: #103d2a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #f3c65e;
+}
+
+.hero {
+    background:
+    linear-gradient(rgba(10,50,30,.75),rgba(10,50,30,.75)),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1400&q=80");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e4ad38;
+    color: #173b29;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    margin: 35px auto;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #174b35;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #26352b;
+    box-shadow: 0 3px 12px #00000015;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #edf5ed;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #174b35;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #68776d;
+}
+
+.panel {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 850px;
+    margin: 35px auto;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.panel h2 {
+    color: #174b35;
+    margin-bottom: 22px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+button {
+    background: #246847;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174b35;
+}
+
+.message {
+    margin-top: 18px;
+    padding: 15px;
+    background: #eaf5e9;
+    border-left: 4px solid #246847;
+    display: none;
+    line-height: 1.7;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #174b35;
+    color: white;
+}
+
+footer {
+    background: #174b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+}

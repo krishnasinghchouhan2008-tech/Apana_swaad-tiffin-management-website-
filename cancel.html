@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cancel Tiffin</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>🍱 APPNA SWAAD</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="customers.html">Customers</a>
+    <a href="search.html">Search</a>
+    <a href="cancel.html">Cancel Tiffin</a>
+    <a href="sunday.html">Sunday Special</a>
+    <a href="bill.html">Monthly Bill</a>
+</nav>
+
+<div class="panel">
+    <h2>❌ Cancel Tiffin</h2>
+
+    <div class="field">
+        <label>Select Customer</label>
+        <select id="cancelSelect">
+            <option value="">Select Customer</option>
+        </select>
+    </div>
+
+   <div class="field">
+    <label>Enter Day (1-31)</label>
+    <input type="number" id="day" min="1" max="31" step="1" required>
+</div>
+
+    <div class="field">
+        <label>Meal to Cancel</label>
+        <select id="mealChoice">
+            <option value="1">Cancel Lunch</option>
+            <option value="2">Cancel Dinner</option>
+            <option value="3">Cancel Both</option>
+        </select>
+    </div>
+
+    <button id="cancelBtn">Cancel Tiffin</button>
+
+    <div id="cancelMsg" class="message"></div>
+</div>
+
+</body>
+</html>
