@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monthly Bill</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>🍱 APPNA SWAAD</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="customers.html">Customers</a>
+    <a href="search.html">Search</a>
+    <a href="cancel.html">Cancel Tiffin</a>
+    <a href="sunday.html">Sunday Special</a>
+    <a href="bill.html">Monthly Bill</a>
+</nav>
+
+<div class="panel">
+    <h2>🧾 Monthly Bill</h2>
+
+    <div class="field">
+        <label>Select Customer</label>
+        <select id="billSelect">
+            <option value="">Select Customer</option>
+        </select>
+    </div>
+
+    <button id="billBtn">Generate Bill</button>
+
+    <div id="billMsg" class="message"></div>
+
+    <h3>Our Tiffin Rates</h3>
+    <p>Lunch: ₹70 per member</p>
+    <p>Dinner: ₹70 per member</p>
+    <p>Both: ₹140 per member</p>
+    <p>Sunday Special: ₹20 per member</p>
+</div>
+
+</body>
+</html>
